@@ -3,10 +3,10 @@
 function ReverseString(str) {
     return str.split("").reverse().join("")
 }
-// console.log(ReverseString("Arafat"))
+console.log(ReverseString("Arafat"))
 
 // Problem 2: Count Vowels in a String
-
+// Expline 1
 function Count(str) {
     const Vowels = "aeiouAEIOU"
     let count = 0
@@ -17,7 +17,7 @@ function Count(str) {
     }
     return count
 }
-// console.log(Count("AbdulAliArafat"))
+console.log(Count("AbdulAliArafat"))
 
 // Problem 3: Check for Palindrome
 
@@ -43,7 +43,7 @@ function largestNum(Arrays) {
 // Problem 5: Remove Duplicates from an Array
 
 function RemoveDuplicates(Array) {
-
+// Expline 2
     return [...new Set(Array)]
 }
 // console.log(RemoveDuplicates([1,1,1,1,1,13,3,3,3,4,4,4,444]))
@@ -73,7 +73,7 @@ function EventNumber(nums) {
 // console.log(EventNumber([1, 3, 45, 56,8,9,6,7, 5, 4, 3, 2, 3]))
 
 // Problem 8: Capitalize First Letter of Each Word
-
+// Expline 3
 function firstLatterCapial(string) {
     let words = string.split(' ')
     let Capitalize = []
@@ -85,3 +85,35 @@ function firstLatterCapial(string) {
     return Capitalize.join(' ')
 }
 console.log(firstLatterCapial("abdul ali arafat"))
+
+// Problem 9: Find the Factorial of a Number
+// Expline 4
+function FactorialNum(num) {
+    let result = 1
+    for (let i = 1; i <= num; i++) {
+        result = result * i
+    }
+    return result
+}
+console.log(FactorialNum(5))
+
+// Problem 10: PingPong Challenge
+// Expline 5
+function PingPong() {
+    for (let i = 1; i <= 20; i++) {
+        if (i % 3 === 0 && i % 5 === 0) {
+            console.log('PingPong')
+        }
+        else if (i % 3 === 0) {
+            console.log('Ping')
+        }
+        else if (i % 5 === 0) {
+            console.log('Pong')
+        }
+        else{
+            console.log(i)
+        }
+    }
+}
+PingPong()
+
